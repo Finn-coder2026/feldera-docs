@@ -12,16 +12,15 @@ tolerance](/pipelines/fault-tolerance).
 
 The file connector has the following configuration parameters:
 
-* `path`: The file to read, which may be specified as a filename or a `file://`
-  URL.  In either case, it should use an absolute path.  Required.
-
-* `buffer_size_byte`: The number of bytes of the file to read at one time.
-  Optional.
-
-* `follow`: If false (the default), the file input connector will read the file
-  to its end and then stop.  If true, after reading the file's initial
-  contents, the connector will watch for additional data appended to the file
-  and continue to read it.
+- `path`: The file to read, which may be specified as a filename or a `file://`
+URL.  In either case, it should use an absolute path.  Required.
+- `buffer_size_byte`: The number of bytes of the file to read at one time.
+Optional.
+- `follow`: If false (the default), the file input connector will read the file
+to its end and then stop.  If true, after reading the file's initial
+contents, the connector will watch for additional data appended to the file
+and continue to read it.
+- [https.md](jrn:/global:docs:document/httpsmd-yaxwxkh)
 
 ## Example
 
